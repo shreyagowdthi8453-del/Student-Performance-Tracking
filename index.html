@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Performance System</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <h1>Student Performance Tracking System</h1>
+
+    <h2>Student Registration</h2>
+
+    <form action="/register" method="POST">
+
+        <label>Student Name:</label><br>
+        <input type="text" name="name" placeholder="Enter your name" required><br><br>
+
+        <label>USN:</label><br>
+        <input type="text" name="usn" placeholder="Enter your USN" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" placeholder="Enter your email" required><br><br>
+
+        <label>Department:</label><br>
+        <input type="text" name="department" placeholder="Enter department" required><br><br>
+
+        <label>Semester:</label><br>
+        <input type="number" name="semester" placeholder="Enter semester" required><br><br>
+
+        <button type="submit">Register</button>
+
+    </form>
+<a href="/ai_prediction">AI Performance Prediction</a>
+</body>
+</html>
