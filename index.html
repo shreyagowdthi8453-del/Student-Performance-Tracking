@@ -2,62 +2,117 @@
 <html>
 <head>
     <title>Student Performance Tracking System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <style>
         body {
-            font-family: Arial;
-            background: #f0f4f8;
+            font-family: Arial, sans-serif;
+            background: #eef2f7;
+            margin: 0;
+            padding: 20px;
             text-align: center;
-            padding: 25px;
         }
+
+        .container {
+            max-width: 650px;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #cccccc;
+        }
+
         h1 {
             color: #17365d;
         }
-        .container {
-            background: white;
-            padding: 25px;
-            max-width: 600px;
-            margin: auto;
-            border-radius: 12px;
+
+        h2 {
+            color: #2457a7;
+            margin-top: 25px;
         }
+
         a {
             display: block;
             background: #2457a7;
             color: white;
-            padding: 12px;
-            margin: 12px;
             text-decoration: none;
-            border-radius: 6px;
+            padding: 13px;
+            margin: 10px auto;
+            border-radius: 7px;
+            max-width: 400px;
         }
+
         a:hover {
             background: #17365d;
         }
+
+        form {
+            margin: 20px auto;
+        }
+
+        input {
+            padding: 10px;
+            margin: 7px;
+            width: 80%;
+            max-width: 350px;
+        }
+
+        button {
+            background: #16834a;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
     </style>
 </head>
+
 <body>
 
 <div class="container">
 
-<h1>Student Performance Tracking System</h1>
-<h2>Welcome!</h2>
+    <h1>Student Performance Tracking System</h1>
+    <p>Manage Student Records, Marks and Attendance</p>
 
-<h3>Student Management</h3>
-<a href="/register">Student Registration</a>
-<a href="/students">View Students</a>
+    <h2>Student Registration</h2>
 
-<h3>Marks Management</h3>
-<a href="/marks">Add Marks</a>
-<a href="/view_marks">View Marks</a>
+    <form action="/register" method="POST">
+        <input type="text" name="name"
+               placeholder="Student Name" required><br>
 
-<h3>Attendance Management</h3>
-<a href="/attendance">Add Attendance</a>
-<a href="/view_attendance">View Attendance</a>
+        <input type="text" name="usn"
+               placeholder="USN" required><br>
 
-<h3>Performance</h3>
-<a href="/performance">Performance Analysis</a>
-<a href="/ai_prediction">AI Performance Prediction</a>
+        <input type="email" name="email"
+               placeholder="Email" required><br>
 
-<h3>Dashboard</h3>
-<a href="/dashboard">View Dashboard</a>
+        <input type="text" name="department"
+               placeholder="Department" required><br>
+
+        <input type="number" name="semester"
+               placeholder="Semester" required><br>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <h2>Student Management</h2>
+    <a href="/students">View Students</a>
+
+    <h2>Marks Management</h2>
+    <a href="/marks">Add Marks</a>
+    <a href="/view_marks">View Marks</a>
+
+    <h2>Attendance Management</h2>
+    <a href="/attendance">Add Attendance</a>
+    <a href="/view_attendance">View Attendance</a>
+
+    <h2>Performance Analysis</h2>
+    <a href="/performance">Performance Analysis</a>
+    <a href="/ai_prediction">AI Performance Prediction</a>
+
+    <h2>Dashboard</h2>
+    <a href="/dashboard">View Dashboard</a>
 
 </div>
 
