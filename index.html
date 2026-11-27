@@ -1,35 +1,65 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Student Performance System</title>
-    <link rel="stylesheet" href="/static/css/style.css">
+    <title>Student Performance Tracking System</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f0f4f8;
+            text-align: center;
+            padding: 25px;
+        }
+        h1 {
+            color: #17365d;
+        }
+        .container {
+            background: white;
+            padding: 25px;
+            max-width: 600px;
+            margin: auto;
+            border-radius: 12px;
+        }
+        a {
+            display: block;
+            background: #2457a7;
+            color: white;
+            padding: 12px;
+            margin: 12px;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+        a:hover {
+            background: #17365d;
+        }
+    </style>
 </head>
 <body>
 
-    <h1>Student Performance Tracking System</h1>
+<div class="container">
 
-    <h2>Student Registration</h2>
+<h1>Student Performance Tracking System</h1>
+<h2>Welcome!</h2>
 
-    <form action="/register" method="POST">
+<h3>Student Management</h3>
+<a href="/register">Student Registration</a>
+<a href="/students">View Students</a>
 
-        <label>Student Name:</label><br>
-        <input type="text" name="name" placeholder="Enter your name" required><br><br>
+<h3>Marks Management</h3>
+<a href="/marks">Add Marks</a>
+<a href="/view_marks">View Marks</a>
 
-        <label>USN:</label><br>
-        <input type="text" name="usn" placeholder="Enter your USN" required><br><br>
+<h3>Attendance Management</h3>
+<a href="/attendance">Add Attendance</a>
+<a href="/view_attendance">View Attendance</a>
 
-        <label>Email:</label><br>
-        <input type="email" name="email" placeholder="Enter your email" required><br><br>
-
-        <label>Department:</label><br>
-        <input type="text" name="department" placeholder="Enter department" required><br><br>
-
-        <label>Semester:</label><br>
-        <input type="number" name="semester" placeholder="Enter semester" required><br><br>
-
-        <button type="submit">Register</button>
-
-    </form>
+<h3>Performance</h3>
+<a href="/performance">Performance Analysis</a>
 <a href="/ai_prediction">AI Performance Prediction</a>
+
+<h3>Dashboard</h3>
+<a href="/dashboard">View Dashboard</a>
+
+</div>
+
 </body>
 </html>
